@@ -3,7 +3,7 @@
 GITHUB_API_HEADER="Accept: application/vnd.github.v3+json"
 
 github::curl() {
-  curl -fsSL "$@" || {
+  curl -fsSL --compressed "$@" || {
     echoerr "GitHub API request failed. If access was denied, add this to the job in your GitHub Actions workflow:"
     echoerr "  permissions:"
     echoerr "    pull-requests: write"
