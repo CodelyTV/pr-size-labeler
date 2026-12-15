@@ -1,0 +1,9 @@
+# Keep archives (e.g. the tarball GitHub Actions downloads) minimal:
+# exclude everything not needed to build and run the action.
+.env                    export-ignore
+.gitattributes          export-ignore
+.github                 export-ignore
+.gitignore              export-ignore
+README.md               export-ignore
+install-dependencies.sh export-ignore
+tests                   export-ignore
